@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descriptive title tag for SEO -->
+    <title>Student Campus Drive Records</title>
+    <!-- Meta description for SEO -->
+    <meta name="description" content="View and manage the list of students who attended campus drives, along with the companies they visited.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Campus Drive Participants</h1>
+            <p>Student Placement Portal</p>
+        </header>
+
+        <section class="add-student-section" aria-label="Add Student Form">
+            <div class="form-group">
+                <input type="text" id="studentName" placeholder="Student Name" required aria-label="Student Name Input">
+                <input type="text" id="companyName" placeholder="Company Name" required aria-label="Company Name Input">
+                <button id="addStudentBtn">Add Student</button>
+            </div>
+            <button id="loadMoreBtn" class="secondary-btn">Load Remote Data (AJAX)</button>
+        </section>
+
+        <section class="table-section" aria-label="Students List Table">
+            <table id="studentsTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Student Name</th>
+                        <th>Company Visited</th>
+                    </tr>
+                </thead>
+                <tbody id="studentList">
+                    <!-- Dynamic content will populate here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
